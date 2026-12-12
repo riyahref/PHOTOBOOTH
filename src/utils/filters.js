@@ -22,20 +22,22 @@ export const applyFilter = (ctx, width, height, filter) => {
         data[i + 2] = Math.min(255, b + 25);
         break;
 
-      case 'matte':
+      case 'matte': {
         const matteFactor = 0.85;
         const matteOffset = 20;
         data[i] = r * matteFactor + matteOffset;
         data[i + 1] = g * matteFactor + matteOffset;
         data[i + 2] = b * matteFactor + matteOffset;
         break;
+      }
 
-      case 'mono':
+      case 'mono': {
         const gray = 0.299 * r + 0.587 * g + 0.114 * b;
         data[i] = gray;
         data[i + 1] = gray;
         data[i + 2] = gray;
         break;
+      }
 
       default:
         break;
