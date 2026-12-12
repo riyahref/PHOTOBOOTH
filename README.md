@@ -15,7 +15,7 @@ A vintage-style digital photobooth web application.
 
 - React 18
 - Vite
-- Tailwind CSS
+- Plain CSS (no UI framework)
 - MediaPipe Face Mesh
 
 ## Development
